@@ -1,26 +1,74 @@
-@import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Body */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(120deg, #fceabb, #f8b500); /* yellow-orange gradient */
+  color: #222;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+  color: #d84315; /* dark orange */
+}
+
+header p {
+  font-size: 16px;
+  color: #4e342e; /* brownish */
+}
+
+/* Section (Cards Layout) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Card */
+.card {
+  background: #fff8e1; /* soft yellow */
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #fbc02d;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 12px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #e65100; /* deep orange */
+}
+
+.card p {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #4e342e;
 }
